@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Пори року</title>
+    <style>
+        body {
+            text-align: center;
+            font-family: Arial;
+            background-color: lightblue;
+        }
+
+        img {
+            width: 400px;
+            height: 250px;
+            border-radius: 10px;
+        }
+
+        button {
+            margin: 5px;
+            padding: 10px 20px;
+            font-size: 16px;
+        }
+    </style>
+</head>
+<body>
+
+<h1 id="h1">Літо</h1>
+
+<p id="season">
+    Літо — найтепліша пора року. У цей час світить яскраве сонце,
+    люди відпочивають та купаються.
+</p>
+
+<img id="image"
+     src="summer.jpg"
+     alt="Літо">
+
+<br><br>
+
+<button onclick="spring()">Весна</button>
+<button onclick="summer()">Літо</button>
+<button onclick="autumn()">Осінь</button>
+<button onclick="winter()">Зима</button>
+
+<script>
+
+    function spring() {
+        document.getElementById("h1").innerHTML = "Весна";
+        document.getElementById("season").innerHTML =
+            "Весна — пора пробудження природи. Розквітають квіти та зеленіють дерева.";
+        document.body.style.backgroundColor = "lightgreen";
+        document.getElementById("image").src =
+            "spring.jpg";
+    }
+
+    function summer() {
+        document.getElementById("h1").innerHTML = "Літо";
+        document.getElementById("season").innerHTML =
+            "Літо — найтепліша пора року. У цей час світить яскраве сонце, люди відпочивають та купаються.";
+        document.body.style.backgroundColor = "lightblue";
+        document.getElementById("image").src =
+            "summer.jpg";
+    }
+
+    function autumn() {
+        document.getElementById("h1").innerHTML = "Осінь";
+        document.getElementById("season").innerHTML =
+            "Восени листя жовтіє та опадає. Часто йдуть дощі й стає прохолодніше.";
+        document.body.style.backgroundColor = "orange";
+        document.getElementById("image").src =
+            "autumn.jpg";
+    }
+
+    function winter() {
+        document.getElementById("h1").innerHTML = "Зима";
+        document.getElementById("season").innerHTML =
+            "Взимку випадає сніг, на вулиці холодно. Діти люблять кататися на санчатах та ліпити сніговиків.";
+        document.body.style.backgroundColor = "aliceblue";
+        document.getElementById("image").src =
+            "winter.webp";
+    }
+
+</script>
+
+</body>
+</html>
